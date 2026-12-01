@@ -1,16 +1,16 @@
+import java.util.ArrayList;
+import java.util.Collections;
 import java.util.Scanner;
+
 
 public class Digital {
 
     public static void main(String[] args) {
 
-        Scanner in = new Scanner(System.in);
-        int n = in.nextInt();
+        // list = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+        ArrayList<Integer> list = new ArrayList<>(Collections.nCopies(10, 0));
 
-        int hours = n / 60;
-        int minutes = n % 60;
-        System.out.println(hours + " hours " + minutes + " minutes.");
-
+        System.out.println(list);
 
     }
 
