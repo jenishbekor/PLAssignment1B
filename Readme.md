@@ -1,5 +1,7 @@
 # Project: Hangman Game
 
+![Game Image] (images/hangman.jpeg)
+
 ## Perared By:
 
 ## Contents
